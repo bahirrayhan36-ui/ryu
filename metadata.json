@@ -1,0 +1,6 @@
+{
+  "name": "Ryu",
+  "description": "Online-first collaborative development workspace with real-time editing, version recovery, project replay, and role-based access control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
